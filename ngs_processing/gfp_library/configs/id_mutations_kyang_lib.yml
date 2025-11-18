@@ -1,0 +1,7 @@
+seq_id: null
+experiment: facs4
+flanked_ref_fasta: ref_fastas/kyang_lib_flanked.fasta
+unflanked_ref_fasta: ref_fastas/kyang_lib_unflanked.fasta
+mutations_dir: processed_reads/kyang_facs4/library/mutations
+filtered_reads_dir: processed_reads/kyang_facs4/library/filtered_reads
+alignment_dir: processed_reads/kyang_facs4/library/alignments

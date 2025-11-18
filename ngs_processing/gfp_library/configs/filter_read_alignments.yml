@@ -1,0 +1,5 @@
+plen: 0.98
+map_quality: 60
+min_qscore: 20
+mismatches: 5
+mean_qscore: 30.0

@@ -1,0 +1,34 @@
+name: ngs_processing
+channels:
+  - conda-forge
+  - bioconda
+  - pytorch
+  - defaults
+dependencies:
+  - biopython
+  - ca-certificates
+  - certifi
+  - ipython
+  - jsonargparse
+  - minimap2
+  - openssl
+  - pandas
+  - pbmm2
+  - pysam
+  - python=3.10
+  - tqdm
+  - ipykernel
+  - seaborn
+  - numpy=1.26
+  - conda-forge::bokeh=3.4
+  - conda-forge::lxml=5.2
+  - conda-forge::networkx=3.3
+  - conda-forge::graphviz
+  - more-itertools
+  - conda-forge::umap-learn
+  - conda-forge::regex
+  - muscle
+  - bioconda::samtools
+  - jupyter_client[version='<8']
+  - notebook
+  - pyzmq[version='<25']

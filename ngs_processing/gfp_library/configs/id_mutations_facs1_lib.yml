@@ -1,0 +1,7 @@
+seq_id: null
+experiment: facs1
+flanked_ref_fasta: ref_fastas/uniprot_lib_flanked.fasta
+unflanked_ref_fasta: ref_fastas/uniprot_lib_unflanked.fasta
+mutations_dir: processed_reads/uniprot_facs1/library/mutations
+filtered_reads_dir: processed_reads/uniprot_facs1/library/filtered_reads
+alignment_dir: processed_reads/uniprot_facs1/library/alignments
